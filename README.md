@@ -32,3 +32,7 @@ This is an independent educational and cultural project.
 ## Author
 
 Hamidollah Soleimani
+## Preview
+
+![Mawlana Website](mawlana-preview.png)
+
